@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background: rgb(15, 15, 63);
+    color: white;
+    height: 400px;
+    font-weight: bolder;
+    width: 400px;
+    
+}
+h3 {
+    margin-bottom: 30px;
+}
+span{
+    background: black;
+    color:red;
+    padding: 25px;
+    font-weight: bolder;
+    margin-top: 0;
+}
